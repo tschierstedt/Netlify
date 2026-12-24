@@ -35,7 +35,8 @@ export default async (req) => {
       },
       body: JSON.stringify({
         app_id: ONESIGNAL_APP_ID,
-        included_segments: ['Total Subscriptions'],
+        target_channel: 'push',
+        included_segments: ['Total Users'],
         headings: { de: title || 'Los Dartos', en: title || 'Los Dartos' },
         contents: { de: message || title, en: message || title },
         url: url || 'https://tschierstedt.github.io/los-dartos-sync/'
